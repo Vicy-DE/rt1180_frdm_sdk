@@ -1,0 +1,184 @@
+manifest:
+  remotes:
+  - name: nxp
+    url-base: https://github.com/NXP
+  - name: nxp-zephyr
+    url-base: https://github.com/nxp-zephyr
+  - name: nxp-mcuxpresso
+    url-base: https://github.com/nxp-mcuxpresso
+  defaults:
+    remote: nxp-mcuxpresso
+  projects:
+  - name: mcux-sdk-middleware-connectivity-framework
+    userdata:
+      owner: nicolas.collonville@nxp.com
+      track_branch: main
+      branch_flow: false
+      display_name: Wireless Connectivity Framework
+      description: Abstraction and Integration Layer for the connectivity Stacks,
+        MAC and Link Layers
+    revision: 2f63c1c13885fce706dc401a1cde725aceca8ba1
+    path: mcuxsdk/middleware/wireless/framework
+    groups:
+    - connectivity-framework
+    - middleware
+    - wireless
+    - ble_nxp
+  - name: genfsk
+    repo-path: mcux-sdk-middleware-genfsk
+    userdata:
+      owner: damien.lefebvre@nxp.com
+      track_branch: develop/main
+      branch_flow: false
+      display_name: Wireless GENFSK
+      description: GENFSK
+    path: mcuxsdk/middleware/wireless/genfsk
+    revision: 86813cdb71cc05c3a4b8a308e174203c4d67d072
+    groups:
+    - genfsk
+    - middleware
+    - wireless
+  - name: ble_controller
+    repo-path: mcuxsdk-middleware-bluetooth-controller
+    userdata:
+      owner: damien.lefebvre@nxp.com
+      track_branch: develop/main
+      branch_flow: false
+      display_name: Wireless BLE Controller
+      description: wireless ble_controller middleware
+    path: mcuxsdk/middleware/wireless/ble_controller
+    revision: cdd2ae4a9d3560b5d646f9571e3d56d139d23b91
+    groups:
+    - ble_controller
+    - middleware
+    - wireless
+    - ble_nxp
+  - name: bluetooth
+    userdata:
+      owner: mihai-octavian.urzica@nxp.com
+      track_branch: develop/main
+      branch_flow: false
+      display_name: Wireless BLE stack
+      description: BLE
+    path: mcuxsdk/middleware/wireless/bluetooth
+    revision: b422792dad99bcc7f23755c57143df41da52a09d
+    url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
+    groups:
+    - bluetooth
+    - middleware
+    - wireless
+    - ble_nxp
+  - name: XCVR
+    userdata:
+      owner: john.vandermeer@nxp.com
+      track_branch: main
+      branch_flow: false
+      display_name: Wireless XCVR Driver
+      description: Transceiver Driver for 2.4GHz narrowband radios
+    path: mcuxsdk/middleware/wireless/XCVR
+    revision: 2a6dac80af6b804c99db5432d74d4a35b8423bfc
+    url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-xcvr
+    groups:
+    - XCVR
+    - middleware
+    - wireless
+    - ble_nxp
+  - name: edgefast_bt_ble
+    userdata:
+      owner: junjie.liu@nxp.com
+      track_branch: main
+      branch_flow: false
+      display_name: Wireless edgefast_bluetooth stack
+      description: BT/BLE edgefast_bluetooth stack
+    path: mcuxsdk/middleware/edgefast_bluetooth
+    revision: 6f85a8b3cb40ed7d0c646402a601ae2f9368a8c8
+    repo-path: mcux-sdk-middleware-edgefast-bluetooth
+    groups:
+    - edgefast_bt_ble
+  - name: ieee-802.15.4
+    userdata:
+      owner: george.stefan@nxp.com
+      track_branch: public_main
+      branch_flow: false
+      display_name: IEEE 802.15.4 MACPHY Software
+      description: Software implementation for the IEEE 802.15.4 MACPHY
+    path: mcuxsdk/middleware/wireless/ieee-802.15.4
+    revision: 4a494a8eab5a055fc5b0791ca384c4275587ac93
+    repo-path: mcux-sdk-middleware-ieee_802.15.4
+    groups:
+    - ieee-802.15.4
+    - middleware
+    - wireless
+  - name: ethermind
+    userdata:
+      owner: vinit.mehta@nxp.com
+      track_branch: main
+      branch_flow: false
+      display_name: Bluetooth and Bluetooth Low Energy Host Stack
+      description: Bluetooth and Bluetooth Low Energy Host Stack.
+    path: mcuxsdk/middleware/wireless/ethermind
+    revision: eed490a9fdf6490be62a9d42ddeaee186818c112
+    url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-ethermind
+    groups:
+    - ethermind
+    - wireless
+  - name: wifi_nxp
+    userdata:
+      owner: null
+      track_branch: release/26.03.00-pvw2
+      branch_flow: false
+      display_name: NXP Wi-Fi
+      description: NXP Wi-Fi
+    path: mcuxsdk/middleware/wifi_nxp
+    revision: 6aa0325e5112eb594f96ddadc9cb209986878048
+    url: https://github.com/NXP/wifi_nxp
+    groups:
+    - wifi_nxp
+  - name: fw_bin
+    userdata:
+      owner: jia.guo_2@nxp.com
+      track_branch: release/26.03.00-pvw2
+      branch_flow: false
+      display_name: RW61X Firmware Binary
+      description: WIFI, BLE and 15.4 Firmware Binaries.
+    path: mcuxsdk/components/conn_fwloader/fw_bin
+    revision: 5429f5410726cc3464f89a40cf1a9b7b50b206cb
+    url: https://github.com/NXP/wifi_nb_fw
+    groups:
+    - fw_bin
+    - wireless
+  - name: zigbee
+    userdata:
+      owner: alexandru.porosanu@nxp.com
+      track_branch: main
+      branch_flow: false
+      display_name: Wireless Zigbee
+      description: Zigbee stack
+    path: mcuxsdk/middleware/wireless/zigbee
+    revision: 9b84dfc0b6672dbab9675d4ae2816aefc4e8b189
+    repo-path: mcux-sdk-middleware-zigbee
+    groups:
+    - zigbee
+  - name: wpa_supplicant-rtos
+    userdata:
+      owner: jia.guo_2@nxp.com
+      track_branch: release/26.03.00-pvw2
+      branch_flow: false
+      display_name: wpa_supplicant-rtos
+      description: wpa_supplicant-rtos
+    path: mcuxsdk/middleware/wireless/wpa_supplicant-rtos
+    revision: 3f8a588b7c131aefd735408fe01e1edcb9d498d3
+    groups:
+    - wpa_supplicant-rtos
+    - wifi_nxp
+  - name: coex
+    userdata:
+      owner: jia.guo_2@nxp.com
+      track_branch: release/26.03.00-pvw2
+      branch_flow: false
+      display_name: coex
+      description: coex examples for NXP RW612 SoC
+    path: mcuxsdk/middleware/wireless/coex
+    revision: c8b908ebf33c191b84a5098fe15cbb7fff33dfb5
+    groups:
+    - coex
